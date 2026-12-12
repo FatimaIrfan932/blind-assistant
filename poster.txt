@@ -1,0 +1,11 @@
+BLIND ASSISTANT - Bolne Wala Chashma
+Machine Learning Project - YOLOv8
+
+Kya Karta Hai?
+1. Cheez Pehchanta Hai - Kursi, Bottle, Aadmi, Gari
+2. Paise Pehchanta Hai - 10, 20, 50, 100, 500, 1000, 5000
+3. Board Parhta Hai - Washroom, Exit
+
+Tech: Python, YOLOv8, OpenCV, Text-to-Speech
+Dataset: 4000 Images - Pakistani Currency
+Team: Fatima Irfan, Bisma Anjum, Samreen Sabir

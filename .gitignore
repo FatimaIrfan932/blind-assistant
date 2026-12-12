@@ -1,0 +1,11 @@
+venv/
+venvvenv/
+runs/
+train/
+valid/
+test/
+__pycache__/
+*.pt
+*.jpg
+*.jpeg
+*.png
